@@ -18,8 +18,9 @@ The first alpha is a **playable vertical slice**, not a content-complete game. I
 | Movement | Third-person controller with strong speed feel, wall run, jet boots, **both** grapple types, **rail grinding and ziplining** |
 | Guns | 1 gun (rifle or SMG), solid feel, works against hordes |
 | Melee | 1 style: **sword**, light/heavy combo |
-| Shield | **Earned** through the tutorial mission (mainline reward): block + one shield move |
-| Enemies | 1 to 2 horde enemy types, up to ~200 active at once |
+| Defence | **Dash** with i-frames from the start; **shield earned** in the tutorial (mainline reward) unlocks **block** (posture bar, stun on break) and **parry** (short, fair timing window) |
+| Enemies | 1 melee type + 1 ranged type, up to ~200 active at once, plus **1 miniboss** at the end of waves |
+| Weapon upgrades | Upgrade framework + 3 modifiers to prove it (e.g. piercing, fire, ricochet) |
 | Hordes toggle | Settings switch that turns hordes off to explore |
 | Hub | One compact hub area with the Frutiger Aero / solarpunk look, multilayer terraces, one gate |
 | Zone | One gated zone: Japanese suburb under siege |
@@ -34,6 +35,7 @@ The first alpha is a **playable vertical slice**, not a content-complete game. I
 
 - More melee styles (dual glaives, rapier, heavy longsword, C4 on a stick)
 - Attachments on odd items (the boomerang ships plain; attachments are the first post-alpha feature)
+- The full weapon modifier list (poison, delayed explosions, combos and more) and extra upgrade slots
 - More gated zones and biomes
 - Bosses
 - Story, cutscenes, voice
@@ -72,23 +74,31 @@ Greybox only. If moving is not fun here, nothing else matters.
 - A greybox **movement course** to test all of it, including a rail line, a zipline cable and a rail-to-wall-run-to-grapple chain
 - **Exit:** a lap of the course feels fast and fluid at 60 fps; both grapples feel different and useful; grinding and ziplining keep speed and chain into the other moves.
 
-### M2. Combat base (M)
+### M2. Combat base (L)
 - Health and damage system shared by player and enemies
 - Gun: hitscan or fast projectile, recoil, muzzle flash, hit markers, ammo or heat
 - Sword: light/heavy combo, hit stop, knockback, combat movement that keeps speed
-- Shield: block, parry window, earned-unlock flow
+- **Dash:** burst in any direction, ground and air, i-frames in the middle, charges; cancels into and out of attacks, wall runs and rails
+- **Shield block:** posture bar that drains on blocked hits, refills over time, and stuns the player when broken
+- **Parry:** ~150 ms window (time-based, not frame-based), checked against the attack's active hitbox with a small tolerance and ~1 frame of input buffer; hit stop and sound on success; window setting for accessibility
+- **Attack telegraph kit** for enemies: wind-up pose, glint and sound; an "unblockable" marker that means dash
+- **Enemy posture** (so parries and heavy hits can break tough enemies)
+- Shield earned-unlock flow
 - Hit feedback: hit flash, numbers or impact FX, sound
 - Built on a weapon framework so new guns and melee styles are data, not new code
-- **Exit:** fighting 10 dummy enemies with gun, sword and shield feels good.
+- **Weapon upgrade framework:** modifier slots, levels, stacking with diminishing returns; first 3 modifiers (piercing, fire, ricochet)
+- **Exit:** fighting 10 dummy enemies with gun, sword and shield feels good; a test dummy with telegraphed attacks can be parried reliably by a new player after a few tries; dash i-frames and posture break read clearly.
 
 ### M3. Horde AI (L)
 - Enemy pooling (no instantiate/destroy at runtime)
 - Simple, cheap brains: chase, surround, attack; NavMesh for pathing, boids-style separation for crowds
+- **Melee type** (rusher) and **ranged type** (shooter that keeps distance), each with telegraphed attacks
+- **Miniboss** at the end of a wave: scales to player level, has a posture bar, a parryable combo and one unblockable attack
 - **AI LOD:** full logic near the player, cheap updates far away, update spread over frames
 - Rendering for crowds: GPU instancing, baked vertex animation (VAT) or animation LOD for distant enemies
 - Spawner and wave director driven by mission data
 - **Hordes toggle** wired to the spawner
-- **Exit:** ~200 enemies active in the perf scene at 60 fps on the laptop; turning hordes off removes all spawns.
+- **Exit:** ~200 enemies active in the perf scene at 60 fps on the laptop; turning hordes off removes all spawns; the wave-end miniboss can only be beaten by using dash, block and parry well.
 
 ### M4. Art pipeline and shaders (M), can run in parallel with M2/M3
 - **Blender to Unity pipeline** written down and tested:
@@ -167,10 +177,13 @@ The systems the alpha cannot ship without, grouped for quick tracking.
 - [ ] Wall run, jet boots, two grapples, rail grinding and ziplining (M1)
 - [ ] Health/damage + weapon framework (M2)
 - [ ] Gun, sword, shield (M2)
+- [ ] Dash i-frames, block with posture, parry (M2)
+- [ ] Weapon upgrade framework + 3 modifiers (M2)
 
 **World and AI**
 - [ ] Enemy pooling, horde AI, AI LOD (M3)
 - [ ] Spawner / wave director + hordes toggle (M3)
+- [ ] Melee + ranged enemy types, wave-end miniboss (M3)
 - [ ] Hub, gate with additive loading, suburb zone (M5)
 
 **Art**
@@ -195,6 +208,7 @@ The systems the alpha cannot ship without, grouped for quick tracking.
 | Hordes kill frame rate | 200 enemies on a 6 GB laptop GPU | Pooling, AI LOD, instancing/VAT, budget checked in M3, not at the end |
 | Speed outruns zone streaming | Fast movement reaches unloaded areas | Additive loading, sight-line blockers at gates, test at top speed |
 | Toon look does not match the reference | Art direction is a key draw | Do M4 early on real assets (the tree), compare side by side with the refs |
+| Parry feels unfair | Tight timing plus hitbox mismatch frustrates players | Time-based window, hitbox-based check, clear telegraphs, playtest with new players, accessibility window setting |
 | Scope creep (weapons, styles, zones) | Many ideas in the outline | Hold to the in/out lists above; new ideas go to post-alpha |
 
 ---
