@@ -2,7 +2,7 @@
 
 Status: **outline only** (15 Dec 2026). Nothing is being built yet. This captures the vision so the roadmap and later design work have one reference.
 
-Engine: Unity 6.7 (URP). Art made in Blender and brought into Unity. Game files and builds live in `ZenithZeta_Alpha`; this repo holds planning and design docs.
+Engine: Unity 6.7 (URP). Camera: **third person**. Art made in Blender and brought into Unity. Game files and builds live in `ZenithZeta_Alpha`; this repo holds planning and design docs.
 
 ---
 
@@ -37,10 +37,10 @@ Distinct fighting styles, each with its own feel. Examples:
 
 ### Starting kit
 - Start with **a gun and a sword**.
-- The **shield** is the tutorial unlock.
+- The **shield** is earned in the tutorial, as a mainline reward.
 
 ### Odd items and attachments
-- Quests unlock odd items, for example **boomerangs**.
+- Optional **map quests** found around the world unlock odd items, for example **boomerangs**. These are side content, not the main path.
 - You can **attach things to them** for bonus damage.
 
 ## 4. Enemies
@@ -67,7 +67,7 @@ Gates out of the hub load different terrains. These are less developed than the 
 ## 6. Progression
 
 - Progression is driven by **missions**.
-- **Quests** unlock odd items (see Combat).
+- **Map quests** (optional, found while exploring) unlock odd items (see Combat).
 - Overall arc: start modest, become a power fantasy.
 
 ## 7. Art direction
@@ -90,7 +90,6 @@ Gates out of the hub load different terrains. These are less developed than the 
 
 These are not decided yet and are left for later design passes:
 - Story, setting lore and who the hordes are
-- Camera: first person, third person, or both
 - How missions are given out and tracked in the hub
 - How many gated zones at launch, and what themes beyond the besieged suburb
 - How attachments on odd items work (slots, crafting, drops)

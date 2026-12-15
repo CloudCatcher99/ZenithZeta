@@ -9,7 +9,7 @@ Companion to [game-design-outline.md](game-design-outline.md).
 
 The first alpha is a **playable vertical slice**, not a content-complete game. It should prove the pillars in one short loop:
 
-> Start in the hub, take a mission, go through a gate into a besieged suburb, move fast, cut through a horde with gun and sword, finish the mission, come back stronger.
+> Start in the hub, take a mission, go through a gate into a besieged suburb, move fast, cut through a horde with gun and sword, earn the shield, and come back stronger. Players who explore can also find an optional map quest that rewards the boomerang.
 
 ### In scope
 
@@ -18,13 +18,13 @@ The first alpha is a **playable vertical slice**, not a content-complete game. I
 | Movement | Third-person controller with strong speed feel, wall run, jet boots, **both** grapple types |
 | Guns | 1 gun (rifle or SMG), solid feel, works against hordes |
 | Melee | 1 style: **sword**, light/heavy combo |
-| Shield | Tutorial unlock: block + one shield move |
+| Shield | **Earned** through the tutorial mission (mainline reward): block + one shield move |
 | Enemies | 1 to 2 horde enemy types, up to ~200 active at once |
 | Hordes toggle | Settings switch that turns hordes off to explore |
 | Hub | One compact hub area with the Frutiger Aero / solarpunk look, multilayer terraces, one gate |
 | Zone | One gated zone: Japanese suburb under siege |
 | Missions | 3 to 5 simple missions (clear area, reach point, defend) |
-| Odd item | Boomerang as one quest reward |
+| Odd item | Boomerang as an **optional map quest** reward (found in the world, not mainline) |
 | Art | Toon shader, outlines, wind shader for foliage, first hero props (the keyaki tree, a few buildings) |
 | Settings | Graphics presets, sensitivity, FOV, key rebinding, hordes toggle |
 | Save | Mission progress and unlocks saved locally |
@@ -40,8 +40,8 @@ The first alpha is a **playable vertical slice**, not a content-complete game. I
 - Large weapon roster, crafting, economy
 - Controller polish beyond basic support, accessibility pass, localisation
 
-### Assumption to confirm
-**Camera is third person.** It suits the anime look and seeing the melee styles. If CCR_Project wants first person or both, Milestone 1 changes most; the rest of the plan holds.
+### Camera
+**Third person** (confirmed). It suits the anime look and shows off the melee styles.
 
 ---
 
@@ -74,7 +74,7 @@ Greybox only. If moving is not fun here, nothing else matters.
 - Health and damage system shared by player and enemies
 - Gun: hitscan or fast projectile, recoil, muzzle flash, hit markers, ammo or heat
 - Sword: light/heavy combo, hit stop, knockback, combat movement that keeps speed
-- Shield: block, parry window, tutorial unlock flow
+- Shield: block, parry window, earned-unlock flow
 - Hit feedback: hit flash, numbers or impact FX, sound
 - Built on a weapon framework so new guns and melee styles are data, not new code
 - **Exit:** fighting 10 dummy enemies with gun, sword and shield feels good.
@@ -112,10 +112,10 @@ Greybox only. If moving is not fun here, nothing else matters.
 - Data-driven mission system (ScriptableObjects): objectives, rewards, unlocks
 - Mission board or NPC in the hub
 - 3 to 5 missions in the suburb (clear, reach, defend)
-- Tutorial mission that unlocks the shield
-- Quest that rewards the **boomerang**
+- Tutorial mission whose reward is the **shield** (mainline: the player earns it)
+- Optional **map quest** placed in the suburb that rewards the **boomerang** (side content, not mainline)
 - Local save of progress, unlocks and settings
-- **Exit:** a new player can go from start to the boomerang reward without help.
+- **Exit:** a new player can go from start to earning the shield and finishing the mainline missions without help; the boomerang quest can be found and completed by exploring.
 
 ### M7. Settings, UI and alpha build (M)
 - Main menu, pause menu, HUD (health, fuel, ammo, objective)
@@ -178,7 +178,7 @@ The systems the alpha cannot ship without, grouped for quick tracking.
 
 **Game**
 - [ ] Mission system + 3 to 5 missions (M6)
-- [ ] Shield tutorial, boomerang reward (M6)
+- [ ] Shield earned in tutorial mission; optional boomerang map quest (M6)
 - [ ] Save system (M6)
 - [ ] Menus, HUD, settings (M7)
 - [ ] Alpha build within performance budget (M7)
