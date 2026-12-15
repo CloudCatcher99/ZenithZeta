@@ -106,6 +106,10 @@ for start in (200,20):
 for code,name,b,col in D:
     x0,y0=P(b+3,160);x1,y1=P(b+1.2,592)
     o.append(f'<line x1="{x0:.1f}" y1="{y0:.1f}" x2="{x1:.1f}" y2="{y1:.1f}" stroke="{RAIL}" stroke-width="1.6"/>')
+# Spire ziplines (guy-wires to each Upper terrace)
+for code,name,b,col in D:
+    x0,y0=P(b+8,40);x1,y1=P(b+8,270)
+    o.append(f'<line x1="{x0:.1f}" y1="{y0:.1f}" x2="{x1:.1f}" y2="{y1:.1f}" stroke="#ff4fd8" stroke-width="2" stroke-dasharray="1 4" stroke-linecap="round"/>')
 # boost panels on spirals
 for start in (200,20):
     for t in (0.15,0.35,0.55,0.75,0.95):
@@ -152,6 +156,7 @@ o.append(f'<text x="{lx}" y="{ly-30}" fill="#fff" font-size="17" font-weight="70
 li('<line x1="0" y1="0" x2="24" y2="0" stroke="#fff" stroke-width="5"/>','Spoke avenue (radial, outward = downhill)')
 li('<line x1="0" y1="0" x2="24" y2="0" stroke="#ff4fd8" stroke-width="4"/>','Spiral Rail (Sonic-style speed line)')
 li('<line x1="0" y1="0" x2="24" y2="0" stroke="#ff4fd8" stroke-width="1.6"/>','Edge and handrails (skate grinds)')
+li('<line x1="0" y1="0" x2="24" y2="0" stroke="#ff4fd8" stroke-width="2" stroke-dasharray="1 4" stroke-linecap="round"/>','Spire zipline (hang and slide)')
 li('<circle cx="12" cy="0" r="5" fill="#fff" stroke="#ff4fd8" stroke-width="2"/>','Boost panel on rail')
 li('<line x1="0" y1="0" x2="24" y2="0" stroke="#fff" stroke-width="3"/>','Loop road (ring, circuit)')
 li('<line x1="0" y1="0" x2="24" y2="0" stroke="#ffd84d" stroke-width="3" stroke-dasharray="3 6"/>','Skyline Line (rooftop grapple route)')

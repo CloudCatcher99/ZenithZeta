@@ -164,7 +164,7 @@ Gate rules (from the alpha roadmap risks):
 
 ### Grind rails (the signature system)
 
-Rails run **across the whole town**. Think of a skate game's city, but with Sonic-style speed lines threaded through it.
+Rails run **across the whole town**. Think of a skate game's city, but with Sonic-style speed lines threaded through it. Every rail can be used two ways: **grind** on top, or **zipline** hanging underneath.
 
 | Rail type | Where | Feel |
 |---|---|---|
@@ -172,15 +172,19 @@ Rails run **across the whole town**. Think of a skate game's city, but with Soni
 | **Spoke rails** | Along each Spoke's stairs and ramps, Crown to canal | Straight downhill speed lines; uphill they need boost panels |
 | **Edge rails** | Along the lip of every terrace ring | Long curved grinds that circle the hill at one height; jump off to drop a terrace |
 | **Handrails and ledges** | Every stair, planter, bench and balcony in district streets | Skate-style: short, many, chainable into combos |
-| **Cable rails** | Foundry crane cables, Skyport mooring lines, Aero tower bridges | High and risky; link rooftops to the rail network |
+| **Cable rails / ziplines** | Foundry crane cables, Skyport mooring lines, Aero tower bridges, Spire guy-wires down to the terraces | Hang and slide underneath; high and fast; link rooftops to the rail network |
+| **Overhead rails** | Above streets and plazas (tram wires, light gantries, arcade canopies) | Zipline-first: catch them from a jump, wall run or grapple, then drop onto a lower rail |
 | **Lift rails** | A few uphill rails with boost panels every ~50 m | The rail way to climb back to the Crown |
+| **Spire ziplines** | Guy-wires from the Spire summit out to each district's Upper terrace | The fastest way off the summit: 8 long ziplines fanning out from the top |
 
 Rail rules:
 - Rails **connect**: every rail end leads to another rail, a wall run, a grapple point or a safe landing within a jump.
+- **Grind or zipline:** land on top to grind; jump up or grapple into a rail from below to hang and zipline. Players can flip from hanging to grinding and back.
+- **Zipline clearance:** overhead rails and cables keep at least 4 m of open space below, so the player's hanging body clears roofs and heads.
 - **Transfer gaps** between parallel rails are a jump or a short boost (6 to 10 m), so players can switch lines.
 - **Boost panels** sit on the Spiral Rails about every 100 m, and on lift rails about every 50 m.
 - Rails are **one colour city-wide** (magenta in the plans) so they read at speed, with district trim on the posts.
-- Grinding is a new movement mechanic; it needs adding to the M1 movement prototype alongside wall run, jet boots and grapple.
+- Grinding and ziplining are part of the M1 movement prototype (added to the alpha roadmap alongside wall run, jet boots and grapple).
 
 ### Other routes
 
@@ -302,7 +306,7 @@ Everything else stays on paper and is blocked out after alpha.
 ## 11. Next steps
 
 1. Lock the district list and names.
-2. Add rail grinding to the M1 movement prototype; after M1, re-measure the greybox metrics and rescale the plan.
+2. Prototype grinding and ziplining in M1 (now in the roadmap); after M1, re-measure the greybox metrics and rescale the plan.
 3. Greybox the alpha slice in Unity (M5).
 4. Write quests for the 35 NPCs, one district at a time.
 
