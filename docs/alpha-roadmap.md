@@ -15,7 +15,7 @@ The first alpha is a **playable vertical slice**, not a content-complete game. I
 
 | Area | Alpha target |
 |---|---|
-| Movement | Third-person controller with strong speed feel, wall run, jet boots, **both** grapple types |
+| Movement | Third-person controller with strong speed feel, wall run, jet boots, **both** grapple types, **rail grinding and ziplining** |
 | Guns | 1 gun (rifle or SMG), solid feel, works against hordes |
 | Melee | 1 style: **sword**, light/heavy combo |
 | Shield | **Earned** through the tutorial mission (mainline reward): block + one shield move |
@@ -66,9 +66,11 @@ Greybox only. If moving is not fun here, nothing else matters.
 - Jet boots (fuel or cooldown, boost and hover)
 - Grapple A, **stretchy:** spring rope, swing, mid-air redirect
 - Grapple B, **solid:** fixed-length line, sharp predictable arcs and pull-to-point
+- **Rail grinding:** snap onto rails from a jump, keep and build momentum downhill, jump between parallel rails, boost panels, bail-outs; skate-style handrails and ledges plus long Sonic-style speed rails
+- **Ziplining:** hang under overhead rails and cables and slide along them; drop, jump off or flip up onto the rail; works with the grapple to catch a cable mid-air
 - Movement tuning stored in ScriptableObjects so values can be tweaked live
-- A greybox **movement course** to test all of it
-- **Exit:** a lap of the course feels fast and fluid at 60 fps; both grapples feel different and useful.
+- A greybox **movement course** to test all of it, including a rail line, a zipline cable and a rail-to-wall-run-to-grapple chain
+- **Exit:** a lap of the course feels fast and fluid at 60 fps; both grapples feel different and useful; grinding and ziplining keep speed and chain into the other moves.
 
 ### M2. Combat base (M)
 - Health and damage system shared by player and enemies
@@ -162,7 +164,7 @@ The systems the alpha cannot ship without, grouped for quick tracking.
 - [ ] Unity project setup, Git LFS, folder layout (M0)
 - [ ] Input system with rebinding (M0, M7)
 - [ ] Player controller + speed feel kit (M1)
-- [ ] Wall run, jet boots, two grapples (M1)
+- [ ] Wall run, jet boots, two grapples, rail grinding and ziplining (M1)
 - [ ] Health/damage + weapon framework (M2)
 - [ ] Gun, sword, shield (M2)
 

@@ -19,6 +19,8 @@ Movement is the heart of the game. It should feel fast, readable and fun on its 
 
 - **Wall running**
 - **Jet boots**
+- **Rail grinding:** rails run all over the hub, skate-game style mixed with Sonic-style speed lines
+- **Ziplining:** hang under overhead rails and cables and slide along them
 - **Grappling hook**, in two kinds:
   - *Stretchy / extensible:* elastic, lets you turn and redirect mid-air.
   - *Solid:* rigid line with sharp, predictable trajectories.
