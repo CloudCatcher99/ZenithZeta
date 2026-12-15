@@ -9,7 +9,7 @@ NPC=[
 (1,"SPR","G",200,62,"Mission board plaza at the foot of the Spire"),
 (2,"SPR","I",300,24,"Spire lobby atrium, ground floor"),
 (3,"SPR","R",60,24,"Spire summit observation ring (+220 m)"),
-(4,"SPR","G",115,105,"Halo Bridge, east span, beside the music kiosk"),
+(4,"SPR","G",115,105,"Halo Bridge over the Crown Pool, east span, beside the music kiosk"),
 (5,"GTF","G",180,555,"Gate 1 arch plaza, next to the gate console"),
 (6,"GTF","I",168,420,"Transit Hall ticket lounge"),
 (7,"GTF","R",195,360,"Billboard gantry above the South Spoke"),
@@ -17,15 +17,15 @@ NPC=[
 (9,"JZQ","I",225,330,"Bluenote Dome club, stage-side booth"),
 (10,"JZQ","G",242,470,"Rain-glass arcade, record stall"),
 (11,"JZQ","R",213,410,"Rooftop bandstand on the Saxophone Tower"),
-(12,"JZQ","H",232,195,"Speakeasy behind a door under the Lower Loop stairs"),
-(13,"GDN","G",270,255,"Great Keyaki root plaza"),
+(12,"JZQ","H",232,195,"Speakeasy behind a door under the Upper Loop stairs"),
+(13,"GDN","G",270,262,"Great Keyaki root plaza"),
 (14,"GDN","I",286,380,"Biodome 2 hydroponics lab"),
 (15,"GDN","R",258,520,"Canopy walk on top of the vertical farm stack"),
 (16,"GDN","U",274,330,"Irrigation cistern, pump gallery"),
 (17,"AER","I",315,340,"Bubble Tower 3 apartment lobby"),
 (18,"AER","R",304,470,"Sky pool deck on Bubble Tower 1"),
-(19,"AER","G",326,205,"Lower Loop tram stop"),
-(20,"AER","H",332,575,"Maintenance ledge outside the rim wall (grapple only)"),
+(19,"AER","G",326,205,"Upper terrace tram stop"),
+(20,"AER","H",332,575,"Maintenance ledge on the canal wall below the outer terrace (grapple only)"),
 (21,"FND","I",0,380,"Main forge workshop"),
 (22,"FND","G",348,250,"Loading yard under the Big Crane"),
 (23,"FND","R",12,485,"Cab of the Big Crane"),
@@ -34,17 +34,17 @@ NPC=[
 (26,"ACD","R",56,525,"Observatory dish catwalk"),
 (27,"ACD","G",34,225,"Lecture garden amphitheatre"),
 (28,"ACD","U",50,290,"Server vault, cold aisle"),
-(29,"HRB","G",90,225,"Fish market pier at the foot of the cascade"),
-(30,"HRB","R",80,455,"Lookout on the waterfall lip"),
+(29,"HRB","G",84,575,"Canal pier at the foot of the Cascade"),
+(30,"HRB","R",78,175,"Lookout at the Cascade source, Crown edge"),
 (31,"HRB","I",100,340,"Teahouse behind the waterfall"),
-(32,"HRB","U",96,160,"Old City ruins under the lagoon (flooded vault)"),
+(32,"HRB","U",100,120,"Old City ruins inside the mountain core, under the Crown"),
 (33,"SKY","R",135,560,"Airship mast mooring ring, beside Gate 5"),
 (34,"SKY","I",142,400,"Pilot lounge in the control tower"),
-(35,"SKY","G",124,270,"Courier depot ramp on the Middle Loop"),
+(35,"SKY","G",124,270,"Courier depot ramp on the Upper Loop"),
 ]
 LAYER={"G":"Street / terrace","I":"Interior","R":"Rooftop / high","U":"Underground","H":"Hidden"}
 if out=="table":
-    names=dict((d[0],d[1]) for d in D); names["SPR"]="Spire Lagoon"
+    names=dict((d[0],d[1]) for d in D); names["SPR"]="Spire Crown"
     print("| ID | District | Layer | Marker (bearing°, radius m) | Location |\n|---|---|---|---|---|")
     for n,d,l,b,r,t in NPC:
         print(f"| `NPC_{n:02d}` | {names[d]} (`{d}`) | {LAYER[l]} | {b}°, {r} m | {t} |")
@@ -54,23 +54,26 @@ W,H=1600,1110
 o.append(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="Segoe UI,Helvetica,Arial,sans-serif">')
 o.append(f'<rect width="{W}" height="{H}" fill="#0f1b2b"/>')
 o.append('<text x="20" y="34" fill="#fff" font-size="24" font-weight="700">Zenith Hub: top-down layout (greybox plan, not to final scale)</text>')
-o.append('<text x="20" y="58" fill="#9fb3c8" font-size="14">North is up. Rings step UP from the lagoon (0 m) to the rim (+75 m). 1 grid ring = 150 m. Diameter ~1.2 km.</text>')
+o.append('<text x="20" y="58" fill="#9fb3c8" font-size="14">North is up. Centre is HIGHEST: terraces step DOWN from the Crown (+120 m) to the canal (0 m). 1 grid ring = 150 m. Diameter ~1.2 km.</text>')
 # wedges
 def wedge(b,r0,r1,col,op):
     a0,a1=b-22.5,b+22.5
     x0,y0=P(a0,r1);x1,y1=P(a1,r1);x2,y2=P(a1,r0);x3,y3=P(a0,r0)
     return f'<path d="M{x0:.1f},{y0:.1f} A{r1*S},{r1*S} 0 0 1 {x1:.1f},{y1:.1f} L{x2:.1f},{y2:.1f} A{r0*S},{r0*S} 0 0 0 {x3:.1f},{y3:.1f} Z" fill="{col}" fill-opacity="{op}" stroke="#0f1b2b" stroke-width="2"/>'
 for code,name,b,col in D:
-    o.append(wedge(b,150,300,col,0.30)); o.append(wedge(b,300,450,col,0.45)); o.append(wedge(b,450,600,col,0.62))
-# rim wall
-o.append(f'<circle cx="{CX}" cy="{CY}" r="{600*S}" fill="none" stroke="#e8f4ff" stroke-width="6"/>')
-# lagoon
-o.append(f'<circle cx="{CX}" cy="{CY}" r="{150*S}" fill="#2f86c4"/>')
-o.append(f'<circle cx="{CX}" cy="{CY}" r="{95*S}" fill="none" stroke="#ffffff" stroke-width="5" stroke-dasharray="2 0"/>')
-o.append(f'<circle cx="{CX}" cy="{CY}" r="{40*S}" fill="#dff6ff" stroke="#fff" stroke-width="3"/>')
+    o.append(wedge(b,150,300,col,0.72)); o.append(wedge(b,300,450,col,0.50)); o.append(wedge(b,450,600,col,0.30))
+# outer canal (water at ground level) + rim edge
+o.append(f'<circle cx="{CX}" cy="{CY}" r="{615*S}" fill="none" stroke="#2f86c4" stroke-width="{30*S}"/>')
+o.append(f'<circle cx="{CX}" cy="{CY}" r="{600*S}" fill="none" stroke="#e8f4ff" stroke-width="3"/>')
+# crown plateau (highest)
+o.append(f'<circle cx="{CX}" cy="{CY}" r="{150*S}" fill="#e9f7ff"/>')
+o.append(f'<circle cx="{CX}" cy="{CY}" r="{95*S}" fill="#7fd3ff" fill-opacity="0.8"/>')
+o.append(f'<circle cx="{CX}" cy="{CY}" r="{55*S}" fill="#e9f7ff"/>')
+o.append(f'<circle cx="{CX}" cy="{CY}" r="{75*S}" fill="none" stroke="#ffffff" stroke-width="5"/>')
+o.append(f'<circle cx="{CX}" cy="{CY}" r="{40*S}" fill="#ffffff" stroke="#9fb3c8" stroke-width="3"/>')
 o.append(f'<text x="{CX}" y="{CY+5}" text-anchor="middle" font-size="12" font-weight="700" fill="#0f1b2b">SPIRE</text>')
 # loops
-for r,lab in [(150,"Lagoon Loop"),(300,"Lower Loop"),(450,"Middle Loop")]:
+for r,lab in [(150,"Crown Loop"),(300,"Upper Loop"),(450,"Middle Loop")]:
     o.append(f'<circle cx="{CX}" cy="{CY}" r="{r*S}" fill="none" stroke="#ffffff" stroke-width="3" stroke-opacity="0.85"/>')
 # undercity tube
 o.append(f'<circle cx="{CX}" cy="{CY}" r="{225*S}" fill="none" stroke="#ff5d73" stroke-width="3" stroke-dasharray="10 7"/>')
@@ -89,16 +92,35 @@ for i in range(16):
     pts.append(P(b,r))
 pts.append(pts[0])
 o.append('<polyline points="'+" ".join(f"{x:.1f},{y:.1f}" for x,y in pts)+'" fill="none" stroke="#ffd84d" stroke-width="3" stroke-dasharray="3 6"/>')
+# grind rails: terrace-edge rails (thin) + two Sonic-style spiral rails
+RAIL="#ff4fd8"
+for r in (158,308,458,592):
+    o.append(f'<circle cx="{CX}" cy="{CY}" r="{r*S}" fill="none" stroke="{RAIL}" stroke-width="1.6" stroke-opacity="0.9"/>')
+for start in (200,20):
+    pts=[]
+    for i in range(0,181):
+        t=i/180; b=start+t*540; r=150+t*450
+        pts.append(P(b,r))
+    o.append('<polyline points="'+" ".join(f"{x:.1f},{y:.1f}" for x,y in pts)+f'" fill="none" stroke="{RAIL}" stroke-width="4"/>')
+# spoke handrails (rail on each spoke, offset)
+for code,name,b,col in D:
+    x0,y0=P(b+3,160);x1,y1=P(b+1.2,592)
+    o.append(f'<line x1="{x0:.1f}" y1="{y0:.1f}" x2="{x1:.1f}" y2="{y1:.1f}" stroke="{RAIL}" stroke-width="1.6"/>')
+# boost panels on spirals
+for start in (200,20):
+    for t in (0.15,0.35,0.55,0.75,0.95):
+        x,y=P(start+t*540,150+t*450)
+        o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="#fff" stroke="{RAIL}" stroke-width="2"/>')
 # cascade
-x0,y0=P(90,600);x1,y1=P(90,150)
-o.append(f'<line x1="{x0:.1f}" y1="{y0+10:.1f}" x2="{x1:.1f}" y2="{y1+10:.1f}" stroke="#7ff0ff" stroke-width="12" stroke-opacity="0.55"/>')
+x0,y0=P(94,600);x1,y1=P(94,150)
+o.append(f'<line x1="{x0:.1f}" y1="{y0:.1f}" x2="{x1:.1f}" y2="{y1:.1f}" stroke="#7ff0ff" stroke-width="12" stroke-opacity="0.55"/>')
 # district labels
 for code,name,b,col in D:
     x,y=P(b+14,650); sb=math.sin(math.radians(b+14)); anc="middle" if abs(sb)<0.3 else ("start" if sb>0 else "end")
     o.append(f'<text x="{x:.1f}" y="{y+5:.1f}" text-anchor="{anc}" font-size="15" font-weight="700" fill="{col}" stroke="#0f1b2b" stroke-width="3" paint-order="stroke">{name}</text>')
 # landmarks
 LM=[("L1",240,32,"Zenith Spire"),("L2",280,232,"Great Keyaki"),("L3",222,330,"Bluenote Dome"),("L4",310,470,"Bubble Towers"),
-    ("L5",354,445,"Big Crane"),("L6",46,560,"Observatory Dish"),("L7",90,420,"The Cascade"),("L8",150,575,"Airship Mast"),("L9",180,95,"Halo Bridge")]
+    ("L5",354,445,"Big Crane"),("L6",46,560,"Observatory Dish"),("L7",96,420,"The Cascade"),("L8",150,575,"Airship Mast"),("L9",180,75,"Halo Bridge")]
 for k,b,r,n in LM:
     x,y=P(b,r)
     o.append(f'<polygon points="{x:.1f},{y-11:.1f} {x+10:.1f},{y:.1f} {x:.1f},{y+11:.1f} {x-10:.1f},{y:.1f}" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/>')
@@ -127,12 +149,15 @@ def li(svg,txt):
     global ly
     o.append(f'<g transform="translate({lx},{ly})">{svg}</g><text x="{lx+34}" y="{ly+5}" fill="#e8f4ff" font-size="14">{txt}</text>'); ly+=30
 o.append(f'<text x="{lx}" y="{ly-30}" fill="#fff" font-size="17" font-weight="700">Legend</text>')
-li('<line x1="0" y1="0" x2="24" y2="0" stroke="#fff" stroke-width="5"/>','Spoke avenue (radial, downhill = speed)')
+li('<line x1="0" y1="0" x2="24" y2="0" stroke="#fff" stroke-width="5"/>','Spoke avenue (radial, outward = downhill)')
+li('<line x1="0" y1="0" x2="24" y2="0" stroke="#ff4fd8" stroke-width="4"/>','Spiral Rail (Sonic-style speed line)')
+li('<line x1="0" y1="0" x2="24" y2="0" stroke="#ff4fd8" stroke-width="1.6"/>','Edge and handrails (skate grinds)')
+li('<circle cx="12" cy="0" r="5" fill="#fff" stroke="#ff4fd8" stroke-width="2"/>','Boost panel on rail')
 li('<line x1="0" y1="0" x2="24" y2="0" stroke="#fff" stroke-width="3"/>','Loop road (ring, circuit)')
 li('<line x1="0" y1="0" x2="24" y2="0" stroke="#ffd84d" stroke-width="3" stroke-dasharray="3 6"/>','Skyline Line (rooftop grapple route)')
 li('<line x1="0" y1="0" x2="24" y2="0" stroke="#ff5d73" stroke-width="3" stroke-dasharray="10 7"/>','Undercity Tube (L-2 tunnels)')
-li('<line x1="0" y1="0" x2="24" y2="0" stroke="#7ff0ff" stroke-width="10" stroke-opacity="0.55"/>','The Cascade (waterfall slide)')
-li('<circle cx="12" cy="0" r="9" fill="none" stroke="#fff" stroke-width="5"/>','Halo Bridge (ring over lagoon)')
+li('<line x1="0" y1="0" x2="24" y2="0" stroke="#7ff0ff" stroke-width="10" stroke-opacity="0.55"/>','The Cascade (Crown to canal slide)')
+li('<circle cx="12" cy="0" r="9" fill="none" stroke="#fff" stroke-width="5"/>','Halo Bridge (ring over Crown Pool)')
 li('<rect x="0" y="-11" width="26" height="22" rx="5" fill="#ff7a3d" stroke="#fff" stroke-width="2"/>','Gate to another zone')
 li('<polygon points="12,-11 22,0 12,11 2,0" fill="#fff"/>','Landmark (L1 to L9)')
 ly+=10
@@ -144,7 +169,7 @@ li('<circle cx="12" cy="0" r="9" fill="#0f1b2b" stroke="#ff5d73" stroke-width="3
 li('<circle cx="12" cy="0" r="9" fill="#0f1b2b" stroke="#fff" stroke-width="2" stroke-dasharray="3 2"/>','Hidden (needs movement skill)')
 ly+=10
 o.append(f'<text x="{lx}" y="{ly}" fill="#fff" font-size="17" font-weight="700">Terrace tint</text>'); ly+=24
-for t in ["Light = Lower terraces (+20 m)","Mid = Middle terraces (+45 m)","Dark = Upper terraces (+75 m)","Blue centre = Lagoon (0 m)"]:
+for t in ["White centre = Crown plateau (+120 m)","Strong = Upper terraces (+80 m)","Mid = Middle terraces (+45 m)","Faint = Outer terraces (+15 m)","Blue ring = canal (0 m), gates"]:
     o.append(f'<text x="{lx}" y="{ly}" fill="#e8f4ff" font-size="14">{t}</text>'); ly+=22
 o.append('</svg>')
 open(out,"w").write("\n".join(o))

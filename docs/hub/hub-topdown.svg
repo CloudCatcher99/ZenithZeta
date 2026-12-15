@@ -1,35 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1110" font-family="Segoe UI,Helvetica,Arial,sans-serif">
 <rect width="1600" height="1110" fill="#0f1b2b"/>
 <text x="20" y="34" fill="#fff" font-size="24" font-weight="700">Zenith Hub: top-down layout (greybox plan, not to final scale)</text>
-<text x="20" y="58" fill="#9fb3c8" font-size="14">North is up. Rings step UP from the lagoon (0 m) to the rim (+75 m). 1 grid ring = 150 m. Diameter ~1.2 km.</text>
-<path d="M710.4,744.0 A210.0,210.0 0 0 1 549.6,744.0 L589.8,647.0 A105.0,105.0 0 0 0 670.2,647.0 Z" fill="#7fd3ff" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M750.5,841.0 A315.0,315.0 0 0 1 509.5,841.0 L549.6,744.0 A210.0,210.0 0 0 0 710.4,744.0 Z" fill="#7fd3ff" fill-opacity="0.45" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M790.7,938.0 A420.0,420.0 0 0 1 469.3,938.0 L509.5,841.0 A315.0,315.0 0 0 0 750.5,841.0 Z" fill="#7fd3ff" fill-opacity="0.62" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M549.6,744.0 A210.0,210.0 0 0 1 436.0,630.4 L533.0,590.2 A105.0,105.0 0 0 0 589.8,647.0 Z" fill="#c98bff" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M509.5,841.0 A315.0,315.0 0 0 1 339.0,670.5 L436.0,630.4 A210.0,210.0 0 0 0 549.6,744.0 Z" fill="#c98bff" fill-opacity="0.45" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M469.3,938.0 A420.0,420.0 0 0 1 242.0,710.7 L339.0,670.5 A315.0,315.0 0 0 0 509.5,841.0 Z" fill="#c98bff" fill-opacity="0.62" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M436.0,630.4 A210.0,210.0 0 0 1 436.0,469.6 L533.0,509.8 A105.0,105.0 0 0 0 533.0,590.2 Z" fill="#8fe39a" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M339.0,670.5 A315.0,315.0 0 0 1 339.0,429.5 L436.0,469.6 A210.0,210.0 0 0 0 436.0,630.4 Z" fill="#8fe39a" fill-opacity="0.45" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M242.0,710.7 A420.0,420.0 0 0 1 242.0,389.3 L339.0,429.5 A315.0,315.0 0 0 0 339.0,670.5 Z" fill="#8fe39a" fill-opacity="0.62" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M436.0,469.6 A210.0,210.0 0 0 1 549.6,356.0 L589.8,453.0 A105.0,105.0 0 0 0 533.0,509.8 Z" fill="#9fe8ff" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M339.0,429.5 A315.0,315.0 0 0 1 509.5,259.0 L549.6,356.0 A210.0,210.0 0 0 0 436.0,469.6 Z" fill="#9fe8ff" fill-opacity="0.45" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M242.0,389.3 A420.0,420.0 0 0 1 469.3,162.0 L509.5,259.0 A315.0,315.0 0 0 0 339.0,429.5 Z" fill="#9fe8ff" fill-opacity="0.62" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M549.6,356.0 A210.0,210.0 0 0 1 710.4,356.0 L670.2,453.0 A105.0,105.0 0 0 0 589.8,453.0 Z" fill="#ffb36b" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M509.5,259.0 A315.0,315.0 0 0 1 750.5,259.0 L710.4,356.0 A210.0,210.0 0 0 0 549.6,356.0 Z" fill="#ffb36b" fill-opacity="0.45" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M469.3,162.0 A420.0,420.0 0 0 1 790.7,162.0 L750.5,259.0 A315.0,315.0 0 0 0 509.5,259.0 Z" fill="#ffb36b" fill-opacity="0.62" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M710.4,356.0 A210.0,210.0 0 0 1 824.0,469.6 L727.0,509.8 A105.0,105.0 0 0 0 670.2,453.0 Z" fill="#ffe27a" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M750.5,259.0 A315.0,315.0 0 0 1 921.0,429.5 L824.0,469.6 A210.0,210.0 0 0 0 710.4,356.0 Z" fill="#ffe27a" fill-opacity="0.45" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M790.7,162.0 A420.0,420.0 0 0 1 1018.0,389.3 L921.0,429.5 A315.0,315.0 0 0 0 750.5,259.0 Z" fill="#ffe27a" fill-opacity="0.62" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M824.0,469.6 A210.0,210.0 0 0 1 824.0,630.4 L727.0,590.2 A105.0,105.0 0 0 0 727.0,509.8 Z" fill="#6fc7e0" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M921.0,429.5 A315.0,315.0 0 0 1 921.0,670.5 L824.0,630.4 A210.0,210.0 0 0 0 824.0,469.6 Z" fill="#6fc7e0" fill-opacity="0.45" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M1018.0,389.3 A420.0,420.0 0 0 1 1018.0,710.7 L921.0,670.5 A315.0,315.0 0 0 0 921.0,429.5 Z" fill="#6fc7e0" fill-opacity="0.62" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M824.0,630.4 A210.0,210.0 0 0 1 710.4,744.0 L670.2,647.0 A105.0,105.0 0 0 0 727.0,590.2 Z" fill="#ff9fc4" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M921.0,670.5 A315.0,315.0 0 0 1 750.5,841.0 L710.4,744.0 A210.0,210.0 0 0 0 824.0,630.4 Z" fill="#ff9fc4" fill-opacity="0.45" stroke="#0f1b2b" stroke-width="2"/>
-<path d="M1018.0,710.7 A420.0,420.0 0 0 1 790.7,938.0 L750.5,841.0 A315.0,315.0 0 0 0 921.0,670.5 Z" fill="#ff9fc4" fill-opacity="0.62" stroke="#0f1b2b" stroke-width="2"/>
-<circle cx="630" cy="550" r="420.0" fill="none" stroke="#e8f4ff" stroke-width="6"/>
-<circle cx="630" cy="550" r="105.0" fill="#2f86c4"/>
-<circle cx="630" cy="550" r="66.5" fill="none" stroke="#ffffff" stroke-width="5" stroke-dasharray="2 0"/>
-<circle cx="630" cy="550" r="28.0" fill="#dff6ff" stroke="#fff" stroke-width="3"/>
+<text x="20" y="58" fill="#9fb3c8" font-size="14">North is up. Centre is HIGHEST: terraces step DOWN from the Crown (+120 m) to the canal (0 m). 1 grid ring = 150 m. Diameter ~1.2 km.</text>
+<path d="M710.4,744.0 A210.0,210.0 0 0 1 549.6,744.0 L589.8,647.0 A105.0,105.0 0 0 0 670.2,647.0 Z" fill="#7fd3ff" fill-opacity="0.72" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M750.5,841.0 A315.0,315.0 0 0 1 509.5,841.0 L549.6,744.0 A210.0,210.0 0 0 0 710.4,744.0 Z" fill="#7fd3ff" fill-opacity="0.5" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M790.7,938.0 A420.0,420.0 0 0 1 469.3,938.0 L509.5,841.0 A315.0,315.0 0 0 0 750.5,841.0 Z" fill="#7fd3ff" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M549.6,744.0 A210.0,210.0 0 0 1 436.0,630.4 L533.0,590.2 A105.0,105.0 0 0 0 589.8,647.0 Z" fill="#c98bff" fill-opacity="0.72" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M509.5,841.0 A315.0,315.0 0 0 1 339.0,670.5 L436.0,630.4 A210.0,210.0 0 0 0 549.6,744.0 Z" fill="#c98bff" fill-opacity="0.5" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M469.3,938.0 A420.0,420.0 0 0 1 242.0,710.7 L339.0,670.5 A315.0,315.0 0 0 0 509.5,841.0 Z" fill="#c98bff" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M436.0,630.4 A210.0,210.0 0 0 1 436.0,469.6 L533.0,509.8 A105.0,105.0 0 0 0 533.0,590.2 Z" fill="#8fe39a" fill-opacity="0.72" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M339.0,670.5 A315.0,315.0 0 0 1 339.0,429.5 L436.0,469.6 A210.0,210.0 0 0 0 436.0,630.4 Z" fill="#8fe39a" fill-opacity="0.5" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M242.0,710.7 A420.0,420.0 0 0 1 242.0,389.3 L339.0,429.5 A315.0,315.0 0 0 0 339.0,670.5 Z" fill="#8fe39a" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M436.0,469.6 A210.0,210.0 0 0 1 549.6,356.0 L589.8,453.0 A105.0,105.0 0 0 0 533.0,509.8 Z" fill="#9fe8ff" fill-opacity="0.72" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M339.0,429.5 A315.0,315.0 0 0 1 509.5,259.0 L549.6,356.0 A210.0,210.0 0 0 0 436.0,469.6 Z" fill="#9fe8ff" fill-opacity="0.5" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M242.0,389.3 A420.0,420.0 0 0 1 469.3,162.0 L509.5,259.0 A315.0,315.0 0 0 0 339.0,429.5 Z" fill="#9fe8ff" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M549.6,356.0 A210.0,210.0 0 0 1 710.4,356.0 L670.2,453.0 A105.0,105.0 0 0 0 589.8,453.0 Z" fill="#ffb36b" fill-opacity="0.72" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M509.5,259.0 A315.0,315.0 0 0 1 750.5,259.0 L710.4,356.0 A210.0,210.0 0 0 0 549.6,356.0 Z" fill="#ffb36b" fill-opacity="0.5" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M469.3,162.0 A420.0,420.0 0 0 1 790.7,162.0 L750.5,259.0 A315.0,315.0 0 0 0 509.5,259.0 Z" fill="#ffb36b" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M710.4,356.0 A210.0,210.0 0 0 1 824.0,469.6 L727.0,509.8 A105.0,105.0 0 0 0 670.2,453.0 Z" fill="#ffe27a" fill-opacity="0.72" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M750.5,259.0 A315.0,315.0 0 0 1 921.0,429.5 L824.0,469.6 A210.0,210.0 0 0 0 710.4,356.0 Z" fill="#ffe27a" fill-opacity="0.5" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M790.7,162.0 A420.0,420.0 0 0 1 1018.0,389.3 L921.0,429.5 A315.0,315.0 0 0 0 750.5,259.0 Z" fill="#ffe27a" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M824.0,469.6 A210.0,210.0 0 0 1 824.0,630.4 L727.0,590.2 A105.0,105.0 0 0 0 727.0,509.8 Z" fill="#6fc7e0" fill-opacity="0.72" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M921.0,429.5 A315.0,315.0 0 0 1 921.0,670.5 L824.0,630.4 A210.0,210.0 0 0 0 824.0,469.6 Z" fill="#6fc7e0" fill-opacity="0.5" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M1018.0,389.3 A420.0,420.0 0 0 1 1018.0,710.7 L921.0,670.5 A315.0,315.0 0 0 0 921.0,429.5 Z" fill="#6fc7e0" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M824.0,630.4 A210.0,210.0 0 0 1 710.4,744.0 L670.2,647.0 A105.0,105.0 0 0 0 727.0,590.2 Z" fill="#ff9fc4" fill-opacity="0.72" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M921.0,670.5 A315.0,315.0 0 0 1 750.5,841.0 L710.4,744.0 A210.0,210.0 0 0 0 824.0,630.4 Z" fill="#ff9fc4" fill-opacity="0.5" stroke="#0f1b2b" stroke-width="2"/>
+<path d="M1018.0,710.7 A420.0,420.0 0 0 1 790.7,938.0 L750.5,841.0 A315.0,315.0 0 0 0 921.0,670.5 Z" fill="#ff9fc4" fill-opacity="0.3" stroke="#0f1b2b" stroke-width="2"/>
+<circle cx="630" cy="550" r="430.5" fill="none" stroke="#2f86c4" stroke-width="21.0"/>
+<circle cx="630" cy="550" r="420.0" fill="none" stroke="#e8f4ff" stroke-width="3"/>
+<circle cx="630" cy="550" r="105.0" fill="#e9f7ff"/>
+<circle cx="630" cy="550" r="66.5" fill="#7fd3ff" fill-opacity="0.8"/>
+<circle cx="630" cy="550" r="38.5" fill="#e9f7ff"/>
+<circle cx="630" cy="550" r="52.5" fill="none" stroke="#ffffff" stroke-width="5"/>
+<circle cx="630" cy="550" r="28.0" fill="#ffffff" stroke="#9fb3c8" stroke-width="3"/>
 <text x="630" y="555" text-anchor="middle" font-size="12" font-weight="700" fill="#0f1b2b">SPIRE</text>
 <circle cx="630" cy="550" r="105.0" fill="none" stroke="#ffffff" stroke-width="3" stroke-opacity="0.85"/>
 <circle cx="630" cy="550" r="210.0" fill="none" stroke="#ffffff" stroke-width="3" stroke-opacity="0.85"/>
@@ -48,7 +51,31 @@
 <line x1="630.0" y1="578.0" x2="630.0" y2="707.5" stroke="#ff5d73" stroke-width="3" stroke-dasharray="10 7"/>
 <line x1="602.0" y1="550.0" x2="472.5" y2="550.0" stroke="#ff5d73" stroke-width="3" stroke-dasharray="10 7"/>
 <polyline points="701.0,193.0 781.7,323.0 932.7,347.8 897.8,496.7 987.0,621.0 857.0,701.7 832.2,852.7 683.3,817.8 559.0,907.0 478.3,777.0 327.3,752.2 362.2,603.3 273.0,479.0 403.0,398.3 427.8,247.3 576.7,282.2 701.0,193.0" fill="none" stroke="#ffd84d" stroke-width="3" stroke-dasharray="3 6"/>
-<line x1="1050.0" y1="560.0" x2="735.0" y2="560.0" stroke="#7ff0ff" stroke-width="12" stroke-opacity="0.55"/>
+<circle cx="630" cy="550" r="110.6" fill="none" stroke="#ff4fd8" stroke-width="1.6" stroke-opacity="0.9"/>
+<circle cx="630" cy="550" r="215.6" fill="none" stroke="#ff4fd8" stroke-width="1.6" stroke-opacity="0.9"/>
+<circle cx="630" cy="550" r="320.59999999999997" fill="none" stroke="#ff4fd8" stroke-width="1.6" stroke-opacity="0.9"/>
+<circle cx="630" cy="550" r="414.4" fill="none" stroke="#ff4fd8" stroke-width="1.6" stroke-opacity="0.9"/>
+<polyline points="594.1,648.7 588.3,648.3 582.4,647.5 576.5,646.4 570.6,645.0 564.8,643.2 558.9,641.0 553.1,638.5 547.3,635.6 541.7,632.4 536.2,628.7 530.8,624.8 525.5,620.5 520.5,615.8 515.7,610.8 511.0,605.5 506.7,599.8 502.6,593.9 498.8,587.6 495.3,581.1 492.1,574.3 489.3,567.3 486.8,560.0 484.8,552.5 483.1,544.9 481.8,537.0 481.0,529.1 480.5,520.9 480.6,512.7 481.1,504.5 482.0,496.1 483.4,487.8 485.3,479.4 487.7,471.1 490.5,462.8 493.8,454.6 497.6,446.6 501.9,438.6 506.6,430.9 511.8,423.3 517.5,415.9 523.6,408.8 530.2,402.0 537.2,395.5 544.6,389.3 552.3,383.5 560.5,378.0 569.0,373.0 577.9,368.3 587.1,364.1 596.6,360.4 606.3,357.2 616.3,354.5 626.5,352.3 637.0,350.6 647.5,349.5 658.3,349.0 669.1,349.0 680.0,349.6 690.9,350.8 701.8,352.7 712.7,355.1 723.6,358.1 734.4,361.7 745.0,366.0 755.5,370.8 765.8,376.2 775.8,382.3 785.6,388.9 795.1,396.0 804.3,403.8 813.1,412.0 821.5,420.8 829.5,430.1 837.1,439.9 844.1,450.2 850.7,460.8 856.7,471.9 862.1,483.4 867.0,495.3 871.3,507.5 874.9,519.9 877.9,532.7 880.2,545.6 881.8,558.8 882.8,572.1 883.0,585.6 882.5,599.1 881.3,612.7 879.4,626.2 876.7,639.8 873.2,653.3 869.1,666.6 864.2,679.8 858.5,692.8 852.2,705.6 845.1,718.1 837.4,730.3 828.9,742.1 819.8,753.5 810.0,764.5 799.6,775.0 788.5,785.0 776.9,794.5 764.7,803.4 752.0,811.7 738.8,819.3 725.1,826.3 711.0,832.6 696.5,838.2 681.7,843.0 666.5,847.0 651.0,850.3 635.3,852.7 619.4,854.3 603.3,855.1 587.1,855.0 570.9,854.1 554.6,852.2 538.4,849.6 522.3,846.0 506.2,841.6 490.4,836.3 474.7,830.1 459.4,823.1 444.3,815.2 429.6,806.5 415.3,797.0 401.5,786.7 388.1,775.6 375.3,763.7 363.1,751.2 351.4,737.9 340.5,724.0 330.2,709.4 320.7,694.2 312.0,678.5 304.0,662.2 296.9,645.5 290.7,628.3 285.3,610.8 280.9,592.9 277.4,574.7 274.8,556.2 273.2,537.5 272.6,518.7 273.0,499.8 274.4,480.9 276.8,461.9 280.2,443.1 284.7,424.3 290.1,405.7 296.5,387.4 304.0,369.3 312.4,351.5 321.8,334.2 332.1,317.3 343.4,300.9 355.6,285.0 368.6,269.7 382.5,255.1 397.2,241.1 412.8,227.9 429.0,215.5 446.0,203.9 463.6,193.1 481.8,183.3 500.7,174.4 520.0,166.5 539.9,159.5 560.1,153.6 580.7,148.8 601.7,145.0 622.9,142.3 644.3,140.7 665.8,140.3 687.5,141.0 709.1,142.9 730.8,145.9 752.3,150.0 773.6,155.3" fill="none" stroke="#ff4fd8" stroke-width="4"/>
+<polyline points="665.9,451.3 671.7,451.7 677.6,452.5 683.5,453.6 689.4,455.0 695.2,456.8 701.1,459.0 706.9,461.5 712.7,464.4 718.3,467.6 723.8,471.3 729.2,475.2 734.5,479.5 739.5,484.2 744.3,489.2 749.0,494.5 753.3,500.2 757.4,506.1 761.2,512.4 764.7,518.9 767.9,525.7 770.7,532.7 773.2,540.0 775.2,547.5 776.9,555.1 778.2,563.0 779.0,570.9 779.5,579.1 779.4,587.3 778.9,595.5 778.0,603.9 776.6,612.2 774.7,620.6 772.3,628.9 769.5,637.2 766.2,645.4 762.4,653.4 758.1,661.4 753.4,669.1 748.2,676.7 742.5,684.1 736.4,691.2 729.8,698.0 722.8,704.5 715.4,710.7 707.7,716.5 699.5,722.0 691.0,727.0 682.1,731.7 672.9,735.9 663.4,739.6 653.7,742.8 643.7,745.5 633.5,747.7 623.0,749.4 612.5,750.5 601.7,751.0 590.9,751.0 580.0,750.4 569.1,749.2 558.2,747.3 547.3,744.9 536.4,741.9 525.6,738.3 515.0,734.0 504.5,729.2 494.2,723.8 484.2,717.7 474.4,711.1 464.9,704.0 455.7,696.2 446.9,688.0 438.5,679.2 430.5,669.9 422.9,660.1 415.9,649.8 409.3,639.2 403.3,628.1 397.9,616.6 393.0,604.7 388.7,592.5 385.1,580.1 382.1,567.3 379.8,554.4 378.2,541.2 377.2,527.9 377.0,514.4 377.5,500.9 378.7,487.3 380.6,473.8 383.3,460.2 386.8,446.7 390.9,433.4 395.8,420.2 401.5,407.2 407.8,394.4 414.9,381.9 422.6,369.7 431.1,357.9 440.2,346.5 450.0,335.5 460.4,325.0 471.5,315.0 483.1,305.5 495.3,296.6 508.0,288.3 521.2,280.7 534.9,273.7 549.0,267.4 563.5,261.8 578.3,257.0 593.5,253.0 609.0,249.7 624.7,247.3 640.6,245.7 656.7,244.9 672.9,245.0 689.1,245.9 705.4,247.8 721.6,250.4 737.7,254.0 753.8,258.4 769.6,263.7 785.3,269.9 800.6,276.9 815.7,284.8 830.4,293.5 844.7,303.0 858.5,313.3 871.9,324.4 884.7,336.3 896.9,348.8 908.6,362.1 919.5,376.0 929.8,390.6 939.3,405.8 948.0,421.5 956.0,437.8 963.1,454.5 969.3,471.7 974.7,489.2 979.1,507.1 982.6,525.3 985.2,543.8 986.8,562.5 987.4,581.3 987.0,600.2 985.6,619.1 983.2,638.1 979.8,656.9 975.3,675.7 969.9,694.3 963.5,712.6 956.0,730.7 947.6,748.5 938.2,765.8 927.9,782.7 916.6,799.1 904.4,815.0 891.4,830.3 877.5,844.9 862.8,858.9 847.2,872.1 831.0,884.5 814.0,896.1 796.4,906.9 778.2,916.7 759.3,925.6 740.0,933.5 720.1,940.5 699.9,946.4 679.3,951.2 658.3,955.0 637.1,957.7 615.7,959.3 594.2,959.7 572.5,959.0 550.9,957.1 529.2,954.1 507.7,950.0 486.4,944.7" fill="none" stroke="#ff4fd8" stroke-width="4"/>
+<line x1="624.1" y1="661.8" x2="621.3" y2="964.3" stroke="#ff4fd8" stroke-width="1.6"/>
+<line x1="546.8" y1="624.9" x2="330.9" y2="836.8" stroke="#ff4fd8" stroke-width="1.6"/>
+<line x1="518.2" y1="544.1" x2="215.7" y2="541.3" stroke="#ff4fd8" stroke-width="1.6"/>
+<line x1="555.1" y1="466.8" x2="343.2" y2="250.9" stroke="#ff4fd8" stroke-width="1.6"/>
+<line x1="635.9" y1="438.2" x2="638.7" y2="135.7" stroke="#ff4fd8" stroke-width="1.6"/>
+<line x1="713.2" y1="475.1" x2="929.1" y2="263.2" stroke="#ff4fd8" stroke-width="1.6"/>
+<line x1="741.8" y1="555.9" x2="1044.3" y2="558.7" stroke="#ff4fd8" stroke-width="1.6"/>
+<line x1="704.9" y1="633.2" x2="916.8" y2="849.1" stroke="#ff4fd8" stroke-width="1.6"/>
+<circle cx="480.5" cy="520.9" r="4" fill="#fff" stroke="#ff4fd8" stroke-width="2"/>
+<circle cx="734.4" cy="361.7" r="4" fill="#fff" stroke="#ff4fd8" stroke-width="2"/>
+<circle cx="819.8" cy="753.5" r="4" fill="#fff" stroke="#ff4fd8" stroke-width="2"/>
+<circle cx="320.7" cy="694.2" r="4" fill="#fff" stroke="#ff4fd8" stroke-width="2"/>
+<circle cx="580.7" cy="148.8" r="4" fill="#fff" stroke="#ff4fd8" stroke-width="2"/>
+<circle cx="779.5" cy="579.1" r="4" fill="#fff" stroke="#ff4fd8" stroke-width="2"/>
+<circle cx="525.6" cy="738.3" r="4" fill="#fff" stroke="#ff4fd8" stroke-width="2"/>
+<circle cx="440.2" cy="346.5" r="4" fill="#fff" stroke="#ff4fd8" stroke-width="2"/>
+<circle cx="939.3" cy="405.8" r="4" fill="#fff" stroke="#ff4fd8" stroke-width="2"/>
+<circle cx="679.3" cy="951.2" r="4" fill="#fff" stroke="#ff4fd8" stroke-width="2"/>
+<line x1="1049.0" y1="579.3" x2="734.7" y2="557.3" stroke="#7ff0ff" stroke-width="12" stroke-opacity="0.55"/>
 <text x="519.9" y="996.5" text-anchor="middle" font-size="15" font-weight="700" fill="#7fd3ff" stroke="#0f1b2b" stroke-width="3" paint-order="stroke">Gatefront Concourse</text>
 <text x="240.0" y="789.3" text-anchor="end" font-size="15" font-weight="700" fill="#c98bff" stroke="#0f1b2b" stroke-width="3" paint-order="stroke">Jazz Quarter</text>
 <text x="188.5" y="444.9" text-anchor="end" font-size="15" font-weight="700" fill="#8fe39a" stroke="#0f1b2b" stroke-width="3" paint-order="stroke">Glasshouse Gardens</text>
@@ -69,12 +96,12 @@
 <text x="597.4" y="244.2" text-anchor="middle" font-size="9" font-weight="700" fill="#0f1b2b">5</text>
 <polygon points="912.0,266.7 922.0,277.7 912.0,288.7 902.0,277.7" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/>
 <text x="912.0" y="281.7" text-anchor="middle" font-size="9" font-weight="700" fill="#0f1b2b">6</text>
-<polygon points="924.0,539.0 934.0,550.0 924.0,561.0 914.0,550.0" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/>
-<text x="924.0" y="554.0" text-anchor="middle" font-size="9" font-weight="700" fill="#0f1b2b">7</text>
+<polygon points="922.4,569.7 932.4,580.7 922.4,591.7 912.4,580.7" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/>
+<text x="922.4" y="584.7" text-anchor="middle" font-size="9" font-weight="700" fill="#0f1b2b">7</text>
 <polygon points="831.2,887.6 841.2,898.6 831.2,909.6 821.2,898.6" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/>
 <text x="831.2" y="902.6" text-anchor="middle" font-size="9" font-weight="700" fill="#0f1b2b">8</text>
-<polygon points="630.0,605.5 640.0,616.5 630.0,627.5 620.0,616.5" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/>
-<text x="630.0" y="620.5" text-anchor="middle" font-size="9" font-weight="700" fill="#0f1b2b">9</text>
+<polygon points="630.0,591.5 640.0,602.5 630.0,613.5 620.0,602.5" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/>
+<text x="630.0" y="606.5" text-anchor="middle" font-size="9" font-weight="700" fill="#0f1b2b">9</text>
 <rect x="613.0" y="965.4" width="34" height="26" rx="6" fill="#ff7a3d" stroke="#fff" stroke-width="3"/>
 <text x="630.0" y="983.4" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">G1</text>
 <rect x="184.6" y="537.0" width="34" height="26" rx="6" fill="#ff7a3d" stroke="#fff" stroke-width="3"/>
@@ -99,7 +126,7 @@
 <circle cx="339.5" cy="704.5" r="10" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/><text x="339.5" y="708.5" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">10</text>
 <polygon points="473.7,777.7 485.7,799.7 461.7,799.7" fill="#ffd84d" stroke="#0f1b2b" stroke-width="2"/><text x="473.7" y="794.7" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">11</text>
 <circle cx="522.4" cy="634.0" r="10" fill="#0f1b2b" stroke="#ffffff" stroke-width="2" stroke-dasharray="3 2"/><text x="522.4" y="638.0" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">12</text>
-<circle cx="451.5" cy="550.0" r="10" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/><text x="451.5" y="554.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">13</text>
+<circle cx="446.6" cy="550.0" r="10" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/><text x="446.6" y="554.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">13</text>
 <rect x="364.3" y="466.7" width="20" height="20" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/><text x="374.3" y="480.7" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">14</text>
 <polygon points="274.0,612.7 286.0,634.7 262.0,634.7" fill="#ffd84d" stroke="#0f1b2b" stroke-width="2"/><text x="274.0" y="629.7" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">15</text>
 <circle cx="399.6" cy="533.9" r="10" fill="#0f1b2b" stroke="#ff5d73" stroke-width="3"/><text x="399.6" y="537.9" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">16</text>
@@ -115,32 +142,36 @@
 <polygon points="934.7,331.5 946.7,353.5 922.7,353.5" fill="#ffd84d" stroke="#0f1b2b" stroke-width="2"/><text x="934.7" y="348.5" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">26</text>
 <circle cx="718.1" cy="419.4" r="10" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/><text x="718.1" y="423.4" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">27</text>
 <circle cx="785.5" cy="419.5" r="10" fill="#0f1b2b" stroke="#ff5d73" stroke-width="3"/><text x="785.5" y="423.5" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">28</text>
-<circle cx="787.5" cy="550.0" r="10" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/><text x="787.5" y="554.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">29</text>
-<polygon points="943.7,481.7 955.7,503.7 931.7,503.7" fill="#ffd84d" stroke="#0f1b2b" stroke-width="2"/><text x="943.7" y="498.7" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">30</text>
+<circle cx="1030.3" cy="507.9" r="10" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/><text x="1030.3" y="511.9" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">29</text>
+<polygon points="749.8,511.5 761.8,533.5 737.8,533.5" fill="#ffd84d" stroke="#0f1b2b" stroke-width="2"/><text x="749.8" y="528.5" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">30</text>
 <rect x="854.4" y="581.3" width="20" height="20" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/><text x="864.4" y="595.3" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">31</text>
-<circle cx="741.4" cy="561.7" r="10" fill="#0f1b2b" stroke="#ff5d73" stroke-width="3"/><text x="741.4" y="565.7" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">32</text>
+<circle cx="712.7" cy="564.6" r="10" fill="#0f1b2b" stroke="#ff5d73" stroke-width="3"/><text x="712.7" y="568.6" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">32</text>
 <polygon points="907.2,814.2 919.2,836.2 895.2,836.2" fill="#ffd84d" stroke="#0f1b2b" stroke-width="2"/><text x="907.2" y="831.2" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">33</text>
 <rect x="792.4" y="760.6" width="20" height="20" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/><text x="802.4" y="774.6" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">34</text>
 <circle cx="786.7" cy="655.7" r="10" fill="#ffffff" stroke="#0f1b2b" stroke-width="2"/><text x="786.7" y="659.7" text-anchor="middle" font-size="10" font-weight="700" fill="#0f1b2b">35</text>
 <text x="630" y="96.0" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">N</text>
 <text x="1250" y="80" fill="#fff" font-size="17" font-weight="700">Legend</text>
-<g transform="translate(1250,110)"><line x1="0" y1="0" x2="24" y2="0" stroke="#fff" stroke-width="5"/></g><text x="1284" y="115" fill="#e8f4ff" font-size="14">Spoke avenue (radial, downhill = speed)</text>
-<g transform="translate(1250,140)"><line x1="0" y1="0" x2="24" y2="0" stroke="#fff" stroke-width="3"/></g><text x="1284" y="145" fill="#e8f4ff" font-size="14">Loop road (ring, circuit)</text>
-<g transform="translate(1250,170)"><line x1="0" y1="0" x2="24" y2="0" stroke="#ffd84d" stroke-width="3" stroke-dasharray="3 6"/></g><text x="1284" y="175" fill="#e8f4ff" font-size="14">Skyline Line (rooftop grapple route)</text>
-<g transform="translate(1250,200)"><line x1="0" y1="0" x2="24" y2="0" stroke="#ff5d73" stroke-width="3" stroke-dasharray="10 7"/></g><text x="1284" y="205" fill="#e8f4ff" font-size="14">Undercity Tube (L-2 tunnels)</text>
-<g transform="translate(1250,230)"><line x1="0" y1="0" x2="24" y2="0" stroke="#7ff0ff" stroke-width="10" stroke-opacity="0.55"/></g><text x="1284" y="235" fill="#e8f4ff" font-size="14">The Cascade (waterfall slide)</text>
-<g transform="translate(1250,260)"><circle cx="12" cy="0" r="9" fill="none" stroke="#fff" stroke-width="5"/></g><text x="1284" y="265" fill="#e8f4ff" font-size="14">Halo Bridge (ring over lagoon)</text>
-<g transform="translate(1250,290)"><rect x="0" y="-11" width="26" height="22" rx="5" fill="#ff7a3d" stroke="#fff" stroke-width="2"/></g><text x="1284" y="295" fill="#e8f4ff" font-size="14">Gate to another zone</text>
-<g transform="translate(1250,320)"><polygon points="12,-11 22,0 12,11 2,0" fill="#fff"/></g><text x="1284" y="325" fill="#e8f4ff" font-size="14">Landmark (L1 to L9)</text>
-<text x="1250" y="360" fill="#fff" font-size="17" font-weight="700">NPC markers (35)</text>
-<g transform="translate(1250,390)"><circle cx="12" cy="0" r="9" fill="#fff" stroke="#0f1b2b" stroke-width="2"/></g><text x="1284" y="395" fill="#e8f4ff" font-size="14">Street / terrace</text>
-<g transform="translate(1250,420)"><rect x="3" y="-9" width="18" height="18" fill="#fff"/></g><text x="1284" y="425" fill="#e8f4ff" font-size="14">Interior</text>
-<g transform="translate(1250,450)"><polygon points="12,-11 23,8 1,8" fill="#ffd84d"/></g><text x="1284" y="455" fill="#e8f4ff" font-size="14">Rooftop / high</text>
-<g transform="translate(1250,480)"><circle cx="12" cy="0" r="9" fill="#0f1b2b" stroke="#ff5d73" stroke-width="3"/></g><text x="1284" y="485" fill="#e8f4ff" font-size="14">Underground</text>
-<g transform="translate(1250,510)"><circle cx="12" cy="0" r="9" fill="#0f1b2b" stroke="#fff" stroke-width="2" stroke-dasharray="3 2"/></g><text x="1284" y="515" fill="#e8f4ff" font-size="14">Hidden (needs movement skill)</text>
-<text x="1250" y="550" fill="#fff" font-size="17" font-weight="700">Terrace tint</text>
-<text x="1250" y="574" fill="#e8f4ff" font-size="14">Light = Lower terraces (+20 m)</text>
-<text x="1250" y="596" fill="#e8f4ff" font-size="14">Mid = Middle terraces (+45 m)</text>
-<text x="1250" y="618" fill="#e8f4ff" font-size="14">Dark = Upper terraces (+75 m)</text>
-<text x="1250" y="640" fill="#e8f4ff" font-size="14">Blue centre = Lagoon (0 m)</text>
+<g transform="translate(1250,110)"><line x1="0" y1="0" x2="24" y2="0" stroke="#fff" stroke-width="5"/></g><text x="1284" y="115" fill="#e8f4ff" font-size="14">Spoke avenue (radial, outward = downhill)</text>
+<g transform="translate(1250,140)"><line x1="0" y1="0" x2="24" y2="0" stroke="#ff4fd8" stroke-width="4"/></g><text x="1284" y="145" fill="#e8f4ff" font-size="14">Spiral Rail (Sonic-style speed line)</text>
+<g transform="translate(1250,170)"><line x1="0" y1="0" x2="24" y2="0" stroke="#ff4fd8" stroke-width="1.6"/></g><text x="1284" y="175" fill="#e8f4ff" font-size="14">Edge and handrails (skate grinds)</text>
+<g transform="translate(1250,200)"><circle cx="12" cy="0" r="5" fill="#fff" stroke="#ff4fd8" stroke-width="2"/></g><text x="1284" y="205" fill="#e8f4ff" font-size="14">Boost panel on rail</text>
+<g transform="translate(1250,230)"><line x1="0" y1="0" x2="24" y2="0" stroke="#fff" stroke-width="3"/></g><text x="1284" y="235" fill="#e8f4ff" font-size="14">Loop road (ring, circuit)</text>
+<g transform="translate(1250,260)"><line x1="0" y1="0" x2="24" y2="0" stroke="#ffd84d" stroke-width="3" stroke-dasharray="3 6"/></g><text x="1284" y="265" fill="#e8f4ff" font-size="14">Skyline Line (rooftop grapple route)</text>
+<g transform="translate(1250,290)"><line x1="0" y1="0" x2="24" y2="0" stroke="#ff5d73" stroke-width="3" stroke-dasharray="10 7"/></g><text x="1284" y="295" fill="#e8f4ff" font-size="14">Undercity Tube (L-2 tunnels)</text>
+<g transform="translate(1250,320)"><line x1="0" y1="0" x2="24" y2="0" stroke="#7ff0ff" stroke-width="10" stroke-opacity="0.55"/></g><text x="1284" y="325" fill="#e8f4ff" font-size="14">The Cascade (Crown to canal slide)</text>
+<g transform="translate(1250,350)"><circle cx="12" cy="0" r="9" fill="none" stroke="#fff" stroke-width="5"/></g><text x="1284" y="355" fill="#e8f4ff" font-size="14">Halo Bridge (ring over Crown Pool)</text>
+<g transform="translate(1250,380)"><rect x="0" y="-11" width="26" height="22" rx="5" fill="#ff7a3d" stroke="#fff" stroke-width="2"/></g><text x="1284" y="385" fill="#e8f4ff" font-size="14">Gate to another zone</text>
+<g transform="translate(1250,410)"><polygon points="12,-11 22,0 12,11 2,0" fill="#fff"/></g><text x="1284" y="415" fill="#e8f4ff" font-size="14">Landmark (L1 to L9)</text>
+<text x="1250" y="450" fill="#fff" font-size="17" font-weight="700">NPC markers (35)</text>
+<g transform="translate(1250,480)"><circle cx="12" cy="0" r="9" fill="#fff" stroke="#0f1b2b" stroke-width="2"/></g><text x="1284" y="485" fill="#e8f4ff" font-size="14">Street / terrace</text>
+<g transform="translate(1250,510)"><rect x="3" y="-9" width="18" height="18" fill="#fff"/></g><text x="1284" y="515" fill="#e8f4ff" font-size="14">Interior</text>
+<g transform="translate(1250,540)"><polygon points="12,-11 23,8 1,8" fill="#ffd84d"/></g><text x="1284" y="545" fill="#e8f4ff" font-size="14">Rooftop / high</text>
+<g transform="translate(1250,570)"><circle cx="12" cy="0" r="9" fill="#0f1b2b" stroke="#ff5d73" stroke-width="3"/></g><text x="1284" y="575" fill="#e8f4ff" font-size="14">Underground</text>
+<g transform="translate(1250,600)"><circle cx="12" cy="0" r="9" fill="#0f1b2b" stroke="#fff" stroke-width="2" stroke-dasharray="3 2"/></g><text x="1284" y="605" fill="#e8f4ff" font-size="14">Hidden (needs movement skill)</text>
+<text x="1250" y="640" fill="#fff" font-size="17" font-weight="700">Terrace tint</text>
+<text x="1250" y="664" fill="#e8f4ff" font-size="14">White centre = Crown plateau (+120 m)</text>
+<text x="1250" y="686" fill="#e8f4ff" font-size="14">Strong = Upper terraces (+80 m)</text>
+<text x="1250" y="708" fill="#e8f4ff" font-size="14">Mid = Middle terraces (+45 m)</text>
+<text x="1250" y="730" fill="#e8f4ff" font-size="14">Faint = Outer terraces (+15 m)</text>
+<text x="1250" y="752" fill="#e8f4ff" font-size="14">Blue ring = canal (0 m), gates</text>
 </svg>
