@@ -39,6 +39,9 @@ The first alpha is a **playable vertical slice**, not a content-complete game. I
 - More gated zones and biomes
 - Bosses
 - Story, cutscenes, voice
+- Sound effects pass for everything (basic placeholder sounds only in alpha)
+- Clothing and hairstyle customization
+- Tech and flesh character upgrades, corruption and mutations (alpha has base stats only, and may show a simple corruption meter in the suburb)
 - Large weapon roster, crafting, economy
 - Controller polish beyond basic support, accessibility pass, localisation
 
@@ -65,11 +68,14 @@ Greybox only. If moving is not fun here, nothing else matters.
 - Character controller: run, sprint, jump, slide, air control, momentum that carries
 - **Speed feel kit:** FOV kick with speed, speed lines, camera shake on landing and boosts, wind audio rising with speed, light motion blur, ground FX
 - Wall run (with wall jump and chaining)
-- Jet boots (fuel or cooldown, boost and hover)
+- Jet boots (fuel or cooldown, boost and hover), two modes: short **push** burst (default) and a **long burn** rocket mode set in settings
 - Grapple A, **stretchy:** spring rope, swing, mid-air redirect
 - Grapple B, **solid:** fixed-length line, sharp predictable arcs and pull-to-point
 - **Rail grinding:** snap onto rails from a jump, keep and build momentum downhill, jump between parallel rails, boost panels, bail-outs; skate-style handrails and ledges plus long Sonic-style speed rails
 - **Ziplining:** hang under overhead rails and cables and slide along them; drop, jump off or flip up onto the rail; works with the grapple to catch a cable mid-air
+- **Grapple-to-rail:** both grapples can attach to a rail or cable from a distance and pull you into a zipline slide
+- **Forgiving rail mounting:** no forced snap-back; mount only on clear intent, with a short buffer and an easy dismount
+- **Speed pacing pass:** acceleration with diminishing returns and speed tiers, so top speed is earned through chained moves (all values tunable)
 - Movement tuning stored in ScriptableObjects so values can be tweaked live
 - A greybox **movement course** to test all of it, including a rail line, a zipline cable and a rail-to-wall-run-to-grapple chain
 - **Exit:** a lap of the course feels fast and fluid at 60 fps; both grapples feel different and useful; grinding and ziplining keep speed and chain into the other moves.
@@ -127,11 +133,13 @@ Greybox only. If moving is not fun here, nothing else matters.
 - Tutorial mission whose reward is the **shield** (mainline: the player earns it)
 - Optional **map quest** placed in the suburb that rewards the **boomerang** (side content, not mainline)
 - Local save of progress, unlocks and settings
+- **Base stats** with a cap (the first progression layer); the cap breaks for tech and flesh come after alpha
+- Optional: a simple **corruption meter** in the suburb zone, with a threshold that ends the run, to test the idea early (corruption resets in the hub)
 - **Exit:** a new player can go from start to earning the shield and finishing the mainline missions without help; the boomerang quest can be found and completed by exploring.
 
 ### M7. Settings, UI and alpha build (M)
 - Main menu, pause menu, HUD (health, fuel, ammo, objective)
-- Settings: graphics presets, resolution, FOV, sensitivity, key rebinding, audio, **hordes on/off**
+- Settings: graphics presets, resolution, FOV, sensitivity, key rebinding, audio, **hordes on/off**, **jet boots mode (push or long burn)**
 - Bug pass, performance pass against the budget below
 - Windows build of the slice
 - **Exit:** alpha build hits all budgets and plays start to finish.
@@ -215,8 +223,10 @@ The systems the alpha cannot ship without, grouped for quick tracking.
 
 ## 6. After alpha (first candidates)
 
-1. Attachments for odd items (boomerang first)
-2. Second melee style (dual glaives or heavy longsword)
-3. Second gated zone
-4. More guns
-5. First boss, for balance
+1. Character progression: tech (cybernetics and bionics, corruption filters via RP) and flesh (corruption mutations with downsides and a death threshold)
+2. Clothing and hairstyle customization
+3. Attachments for odd items (boomerang first)
+4. Second melee style (dual glaives or heavy longsword)
+5. Second gated zone
+6. More guns
+7. First boss, for balance

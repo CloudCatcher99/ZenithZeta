@@ -18,12 +18,25 @@ Engine: Unity 6.7 (URP). Camera: **third person**. Art made in Blender and broug
 Movement is the heart of the game. It should feel fast, readable and fun on its own, before any enemies are added.
 
 - **Wall running**
-- **Jet boots**
+- **Jet boots**, with two modes (the second is a setting): a short **push** burst (default), or a **long burn** like a rocket for sustained thrust
 - **Rail grinding:** rails run all over the hub, skate-game style mixed with Sonic-style speed lines
 - **Ziplining:** hang under overhead rails and cables and slide along them
+  - **Grapple-to-rail:** either grapple can **attach to a rail or cable from a distance** and pull you into a zipline slide, so rails are reachable from below and from the air
 - **Grappling hook**, in two kinds:
   - *Stretchy / extensible:* elastic, lets you turn and redirect mid-air.
   - *Solid:* rigid line with sharp, predictable trajectories.
+
+### Speed pacing
+
+Speed must feel **earned**. Early prototype feedback: smooth, but speed builds too fast, and slowing it down too much would feel bad. The target:
+- A **fast but clear baseline**, then higher speed tiers reached through **chained moves** (rails, wall runs, boosts, grapples), with **diminishing returns** near the top.
+- Top speed is reachable but **costs momentum management**: a mistake or a hit drops you a tier.
+- In battle you are **minding your pace**: dashes, blocks and parries trade speed for safety, and good play brings it back.
+- All values live in tunable data, so the pacing can be balanced by playtests.
+
+### Rail mounting
+
+Mounting a rail must feel **forgiving, never forced**: no snap-back or pulling the player onto a rail they are not committing to. Mount only on clear intent (jump or grapple onto it, or touch it while grinding input is held), with a short buffer, and always allow an easy dismount.
 
 ## 3. Combat
 
@@ -111,6 +124,35 @@ Gates out of the hub load different terrains. These are less developed than the 
 - Progression is driven by **missions**.
 - **Map quests** (optional, found while exploring) unlock odd items (see Combat).
 - Overall arc: start modest, become a power fantasy.
+- Power grows in **three ways**: **weapon upgrades** (section 3), **character base stats**, and, once stats cap, **tech** or **flesh** upgrades (below).
+
+### The character
+
+- You play **one specific protagonist**. Their **body proportions are fixed**.
+- **Customization is cosmetic:** **clothing** and **hairstyle** (plus colours), shown on the third-person camera.
+
+### Character upgrades: stats, tech and flesh
+
+**Base stats** (for example health, posture, damage, speed handling, jet fuel) grow through play, up to a **cap**. After the cap, the player can go beyond it in two ways:
+
+| | **Tech path** | **Flesh path** |
+|---|---|---|
+| What | Cybernetics and bionics | Mutations from **corruption** |
+| Gains | Solid, reliable stat increases | **Larger** stat increases than tech |
+| Costs | Research points and installs | **Downsides** on other stats, and a **risk of death** |
+| Corruption | Avoided by **filters**, unlocked progressively with **research points (RP)** | Embraced: more corruption means more mutation |
+
+**The miasma and corruption** are the world's primary narrative villain. The environment (zones, enemies, the miasma itself) adds corruption to the player.
+
+**Corruption rules:**
+- Each mutation stage unlocks as corruption rises. Mutations raise some stats a lot and lower others.
+- There is a **corruption threshold**. If corruption **exceeds the threshold during a match** (a mission in a gated zone), the player **dies**.
+- The threshold can be **raised** through progression, so mutation can be pushed further over time.
+- Corruption **decays naturally to baseline** when the player is back in the **main city**, so every run starts clean.
+- **Tech filters** reduce corruption gain; each filter tier is unlocked with **RP**, so tech-heavy players take less corruption while flesh-heavy players take more and gain more.
+- Players can mix both paths, but heavy flesh makes the death threshold more urgent.
+
+**Design intent:** tech is the safe, steady route; flesh is the risky, high-reward route. Choosing between them (or mixing) is a main long-term decision.
 
 ## 7. Art direction
 
@@ -135,3 +177,7 @@ These are not decided yet and are left for later design passes:
 - How missions are given out and tracked in the hub
 - How many gated zones at launch, and what themes beyond the besieged suburb
 - How attachments on odd items work (slots, crafting, drops)
+- Numbers for the stat cap, the corruption threshold, mutation lists, tech tiers and RP costs
+- How corruption is shown (HUD meter, visible body changes on the protagonist) and what mutations look like
+- Which stats each mutation raises and lowers, and whether mutations can be reversed in the city
+- Sound design: the intent is sound effects for everything (actions, UI, ambience), planned after the prototype
