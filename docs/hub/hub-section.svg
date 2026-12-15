@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 640" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="1400" height="640" fill="#0f1b2b"/>
+<text x="20" y="34" fill="#fff" font-size="24" font-weight="700">Zenith Hub: cross-section, west to east (vertical exaggerated)</text>
+<text x="20" y="58" fill="#9fb3c8" font-size="14">Glasshouse Gardens (W) | Crown and Spire | Cascade Harbor (E). The centre is the highest point. Layers L-2 to L4.</text>
+<polygon points="236.0,588.2 236.0,520.0 270.0,520.0 270.0,503.5 397.5,503.5 397.5,470.5 525.0,470.5 525.0,432.0 652.5,432.0 652.5,388.0 907.5,388.0 907.5,432.0 1035.0,432.0 1035.0,470.5 1162.5,470.5 1162.5,503.5 1290.0,503.5 1290.0,520.0 1324.0,520.0 1324.0,588.2" fill="#33475e"/>
+<rect x="236.0" y="518.0" width="34.0" height="10" fill="#2f86c4"/>
+<rect x="1290.0" y="518.0" width="34.0" height="10" fill="#2f86c4"/>
+<rect x="699.2" y="386.0" width="34.0" height="8" fill="#7fd3ff"/><rect x="826.8" y="386.0" width="34.0" height="8" fill="#7fd3ff"/>
+<rect x="321.0" y="533.2" width="918.0" height="11.0" fill="#1d2c3f" stroke="#7fd3ff" stroke-dasharray="4 4"/>
+<text x="325.2" y="543.2" fill="#7fd3ff" font-size="11">L-1 Underground: metro, cisterns, vaults, service tunnels (-15 m)</text>
+<rect x="423.0" y="569.5" width="714.0" height="15.4" fill="#2a1d2b" stroke="#ff5d73" stroke-dasharray="10 6"/>
+<text x="427.2" y="581.5" fill="#ff9aa8" font-size="11">L-2 Undercity: Tube loop, Deep Gate G6 (-40 m)</text>
+<rect x="678.0" y="454.0" width="204.0" height="49.5" fill="#2a1d2b" stroke="#ff5d73" stroke-dasharray="6 4"/>
+<text x="780.0" y="484.0" text-anchor="middle" fill="#ff9aa8" font-size="11">Old City ruins inside the mountain core</text>
+<rect x="278.5" y="462.8" width="16.1" height="40.7" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="300.6" y="456.2" width="22.9" height="47.3" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="334.6" y="478.2" width="15.3" height="25.3" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="355.9" y="456.2" width="13.6" height="47.3" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="406.0" y="430.9" width="25.5" height="39.6" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="436.6" y="425.4" width="16.1" height="45.1" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="461.2" y="438.6" width="23.8" height="31.9" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="491.0" y="436.4" width="17.0" height="34.1" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="533.5" y="394.6" width="24.6" height="37.4" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="566.6" y="401.2" width="16.1" height="30.8" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="591.3" y="386.9" width="17.0" height="45.1" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="614.2" y="389.1" width="24.6" height="42.9" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="656.8" y="351.7" width="20.4" height="36.3" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="865.0" y="335.2" width="16.1" height="52.8" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="889.6" y="347.3" width="14.4" height="40.7" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="916.0" y="392.4" width="25.5" height="39.6" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="950.0" y="377.0" width="24.6" height="55.0" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="982.3" y="382.5" width="18.7" height="49.5" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="1009.5" y="381.4" width="18.7" height="50.6" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="1043.5" y="429.8" width="16.1" height="40.7" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="1068.2" y="448.5" width="24.6" height="22.0" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="1098.8" y="418.8" width="13.6" height="51.7" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="1120.8" y="417.7" width="20.4" height="52.8" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="1171.0" y="470.5" width="15.3" height="33.0" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="1192.2" y="470.5" width="18.7" height="33.0" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="1222.0" y="471.6" width="17.0" height="31.9" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<rect x="1248.3" y="461.7" width="18.7" height="41.8" fill="#7fb6d9" fill-opacity="0.55" stroke="#cfefff" stroke-width="1"/>
+<polygon points="754.5,388.0 771.5,168.0 788.5,168.0 805.5,388.0" fill="#dff6ff" fill-opacity="0.9"/>
+<text x="780.0" y="162.0" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Zenith Spire L4 (+320 m)</text>
+<line x1="712.0" y1="374.8" x2="754.5" y2="374.8" stroke="#fff" stroke-width="4"/><line x1="805.5" y1="374.8" x2="848.0" y2="374.8" stroke="#fff" stroke-width="4"/>
+<text x="652.5" y="366.0" fill="#fff" font-size="11">Halo Bridge</text>
+<polyline points="907.5,388.0 907.5,432.0 1035.0,432.0 1035.0,470.5 1162.5,470.5 1162.5,503.5 1290.0,503.5 1290.0,520.0" fill="none" stroke="#7ff0ff" stroke-width="6" stroke-opacity="0.8"/>
+<text x="1120.0" y="399.0" fill="#7ff0ff" font-size="12">The Cascade (Crown to canal)</text>
+<path d="M661.0,355.0 C559.0,355.0 499.5,415.5 440.0,437.5 S304.0,476.0 270.0,492.5" fill="none" stroke="#ff4fd8" stroke-width="4"/>
+<path d="M899.0,355.0 C1001.0,355.0 1060.5,415.5 1120.0,437.5 S1256.0,476.0 1290.0,492.5" fill="none" stroke="#ff4fd8" stroke-width="4"/>
+<text x="270.0" y="283.5" fill="#ff4fd8" font-size="12">Spiral Rails: grind down from the Crown, boost panels to ride back up</text>
+<circle cx="270.0" cy="500.5" r="4" fill="#ff4fd8"/>
+<circle cx="397.5" cy="467.5" r="4" fill="#ff4fd8"/>
+<circle cx="525.0" cy="429.0" r="4" fill="#ff4fd8"/>
+<circle cx="652.5" cy="385.0" r="4" fill="#ff4fd8"/>
+<circle cx="907.5" cy="385.0" r="4" fill="#ff4fd8"/>
+<circle cx="1035.0" cy="429.0" r="4" fill="#ff4fd8"/>
+<circle cx="1162.5" cy="467.5" r="4" fill="#ff4fd8"/>
+<circle cx="1290.0" cy="500.5" r="4" fill="#ff4fd8"/>
+<text x="401.8" y="486.5" fill="#ff4fd8" font-size="11">● edge rail on every terrace lip</text>
+<circle cx="588.8" cy="371.5" r="30" fill="#8fe39a" fill-opacity="0.8"/><rect x="587.0" y="371.5" width="5" height="60.5" fill="#8a6a4a"/>
+<text x="557.3" y="327.5" fill="#8fe39a" font-size="12">Great Keyaki</text>
+<line x1="10" y1="168.0" x2="236.0" y2="168.0" stroke="#ffffff" stroke-opacity="0.15"/>
+<text x="12" y="164.0" fill="#e8f4ff" font-size="12">L4 Spire summit</text>
+<line x1="10" y1="388.0" x2="236.0" y2="388.0" stroke="#ffffff" stroke-opacity="0.15"/>
+<text x="12" y="384.0" fill="#e8f4ff" font-size="12">Crown plateau +120 (L3 roofs above)</text>
+<line x1="10" y1="432.0" x2="236.0" y2="432.0" stroke="#ffffff" stroke-opacity="0.15"/>
+<text x="12" y="428.0" fill="#e8f4ff" font-size="12">Upper terraces +80</text>
+<line x1="10" y1="470.5" x2="236.0" y2="470.5" stroke="#ffffff" stroke-opacity="0.15"/>
+<text x="12" y="466.5" fill="#e8f4ff" font-size="12">Middle terraces +45</text>
+<line x1="10" y1="503.5" x2="236.0" y2="503.5" stroke="#ffffff" stroke-opacity="0.15"/>
+<text x="12" y="499.5" fill="#e8f4ff" font-size="12">Outer terraces +15</text>
+<line x1="10" y1="520.0" x2="236.0" y2="520.0" stroke="#ffffff" stroke-opacity="0.15"/>
+<text x="12" y="516.0" fill="#e8f4ff" font-size="12">Canal 0 m, gates</text>
+<text x="236.0" y="608.2" fill="#9fb3c8" font-size="12">W canal / Gate 2</text><text x="1239.0" y="608.2" fill="#9fb3c8" font-size="12">E canal / Gate 4</text>
+</svg>
