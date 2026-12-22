@@ -1,4 +1,4 @@
-# Anime city games: Neverness to Everness, Zenless Zone Zero, Ananta
+# Anime city games: Neverness to Everness, Zenless Zone Zero
 
 ## Neverness to Everness (Hotta Studio, Unreal Engine 5)
 - City of Hethereau: modern streets mixed with the supernatural. Players can buy property, run shops, and enter ordinary convenience stores.
@@ -11,9 +11,7 @@
 - Set after a disaster, but the mood is **community, not gloom**.
 - New characters start from "what players haven't seen before".
 
-## Ananta (Naked Rain)
-Named by the project owner as an inspiration for map and movement. The UI thread researched it on 22 Dec 2026, so it is not repeated here.
-Look for its notes in project memory and in the UI pull request.
+Ananta has its own page: [ananta.md](ananta.md).
 
 ## For ZenithZeta
 - Our Stacked City already uses the same split (generated base, one crowd manager). We are on the right track technically.

@@ -18,7 +18,8 @@ What other games already solved, and what ZenithZeta should take from each. One 
 | [hordes/left-4-dead-director.md](hordes/left-4-dead-director.md) | Wave pacing, tension and relief |
 | [hordes/fair-group-combat.md](hordes/fair-group-combat.md) | Attack slots and tokens, enemy roles |
 | [worlds/hades.md](worlds/hades.md) | Hub that reacts to the player |
-| [worlds/anime-cities.md](worlds/anime-cities.md) | Neverness to Everness, Zenless Zone Zero, Ananta |
+| [worlds/anime-cities.md](worlds/anime-cities.md) | Neverness to Everness, Zenless Zone Zero |
+| [worlds/ananta.md](worlds/ananta.md) | Ananta, a named inspiration for map and movement |
 | [worlds/gravity-rush.md](worlds/gravity-rush.md) | Vertical city art direction |
 
 Yakuza, Cyberpunk 2077, Mirror's Edge Catalyst and Assassin's Creed as **cities** are covered in the
